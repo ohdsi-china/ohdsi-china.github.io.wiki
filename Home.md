@@ -5,7 +5,7 @@ Welcome to the ohdsi-china.github.io wiki!
 |Domain|Vocabulary/Standard|Version|Availability|Note|
 |------|-------------------|-------|------------|-----------|
 |Clinical|SNOMED CT|?|?|?|
-|Device|医疗器械分类目录|2017| [http://www.sda.gov.cn/gyx02302/flml.htm] |?|
+|Device|医疗器械分类目录|2017| [link](http://www.sda.gov.cn/gyx02302/flml.htm) |?|
 |Disease|?|?|?|?|
 |Function|?|?|?|?|
 |Laboratory|?|?|?|?|

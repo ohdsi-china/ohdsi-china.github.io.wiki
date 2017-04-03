@@ -14,5 +14,6 @@ Welcome to the ohdsi-china.github.io wiki!
 |Medication|NDF-RT中文版|?| [link](https://www.nlm.nih.gov/research/umls/sourcereleasedocs/current/NDFRT/metadata.html) |NLM UMLS|
 |Payment|全国按疾病诊断相关分组（C－DRG）收付费规范|2018|?|?|
 |Phenotype|中文人类表型本体CHPO|2017| [link](http://www.chinahpo.org) |中文人类表型标准用语联盟|
+|Procedure|手术与操作编码标准|2017| [link](http://www.moh.gov.cn/cmsresources/mohbgt/cmsrsdocument/doc16707.pdf) |中华人民共和国卫生行业标准|
 |Standards|?|?|?|?|
 |Unit|UCUM计量单位统一代码|?|?|?|

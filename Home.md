@@ -15,7 +15,7 @@ Welcome to the OHDSI中国工作组 － CDM与术语标准分组 wiki!
 |Literature|中文医学主题词表（CMeSH）|2016| [link](http://cmesh.imicams.ac.cn) | [医科院信息研究所](http://www.imicams.ac.cn/publish/default/yxzszzyjs1/)|
 |Medication|国家药品编码本位码|2016-12-5| [link](http://www.sda.gov.cn/WS01/CL1928/168753.html) |国家食品药品监管总局|
 |Medication|NDF-RT中文版|?| [link](https://www.nlm.nih.gov/research/umls/sourcereleasedocs/current/NDFRT/metadata.html) |NLM UMLS|
-|Payment|全国按疾病诊断相关分组（C－DRG）收付费规范|2018| [link](http://www.gdhealth.net.cn/uploadfile/2016/0808/20160808055332483.pdf) |?|
+|Payment|全国按疾病诊断相关分组（CN-DRGs）收付费规范|2018| [link](http://www.cn-drgs.org.cn/CN-DRGs) |卫生计生委|
 |Phenotype|中文人类表型本体CHPO|2017| [link](http://www.chinahpo.org) |中文人类表型标准用语联盟|
 |Procedure|手术与操作编码标准|2017| [link](http://www.moh.gov.cn/cmsresources/mohbgt/cmsrsdocument/doc16707.pdf) |中华人民共和国卫生行业标准|
 |Standards|卫生计生标准|2017| [link](http://www.moh.gov.cn/zhuz/wjjsbz/wsbz.shtml) |卫生计生委|

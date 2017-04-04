@@ -8,7 +8,7 @@ Welcome to the OHDSI中国工作组 － CDM与术语标准分组 wiki!
 |------|-------------------|-------|------------|-----------|
 |Clinical|SNOMED CT|2017| [link](http://www.snomed.org/) |SNOMED International|
 |Device|医疗器械分类目录|2017| [link](http://www.sda.gov.cn/gyx02302/flml.htm) |国家食品药品监管总局|
-|Disease|国际疾病分类编码 ICD10|2016| [link](http://apps.who.int/classifications/icd10/browse/2016/en) |WHO|
+|Disease|疾病分类与代码（修订版） ICD10|2011| [link](http://www.moh.gov.cn/mohbgt/s6694/201202/54033.shtml) |卫生部|
 |Function|国际功能分类编码 ICF |2017| [link](http://apps.who.int/classifications/icfbrowser/Default.aspx) |WHO|
 |Laboratory|UMLS LOINC 中文版|2015| [link](https://www.nlm.nih.gov/research/umls/sourcereleasedocs/current/LNC-ZH-CN/metadata.html) |NLM UMLS|
 |Laboratory|临床检验项目分类与代码|2017| [link](http://www.moh.gov.cn/zhuz/s9492/201212/33995.shtml) |卫生计生委|

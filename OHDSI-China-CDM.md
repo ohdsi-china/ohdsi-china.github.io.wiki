@@ -2,8 +2,9 @@
 
 ## OHDSI China CDM Phase I Plan
 
+
 |Domain|Vocabulary/Standard|Concept IDs|Note|
-|------|-------------------|-------|------------|-----------|
+|------|-------------------|-------|------------|
 |Disease|疾病分类与代码 ICD10|1861001000-|TBD|
 |Drug|NCCD| 1862001000-|TBD|
 |Drug|国家药品编码本位码|1862501000-|TBD|
